@@ -68,3 +68,18 @@
 4. 개발 계획 - prototype : 유지수
 5. 개발 계획 - 역할분담, 일정, 제품 평가 기준 : 박강인
 6. reference
+
+***
+## [210420] Google Meet
+  
+### 요구사항 제안서 역할 분담
+
+IEEE Std 830-1998 p.11-20 참고
+
+1. Introduction : 김찬호
+2. Overall Description - Product perspective, Product functions, User characteristics : 유지수
+3. Overall Description - Constraints, Assumptions and dependencies, Apportioning of requirements : 이준성
+4. Specific requirements - External interface requirements, Software system attributes : 박강인
+5. Specific requirements - Functional requirements, Performance requirements : 소예림
+6. Specific requirements - Logical database requirements, Design Constraints : 배수영
+7. Supporting Information
