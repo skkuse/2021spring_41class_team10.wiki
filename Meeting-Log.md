@@ -70,9 +70,9 @@
 6. reference
 
 ***
-## [210420] Google Meet
+## [210419] Google Meet
   
-### 요구사항 제안서 역할 분담
+### 요구사항 명세서 역할 분담
 
 IEEE Std 830-1998 p.11-20 참고
 
@@ -83,3 +83,27 @@ IEEE Std 830-1998 p.11-20 참고
 5. Specific requirements - Functional requirements, Performance requirements : 소예림
 6. Specific requirements - Logical database requirements, Design Constraints : 배수영
 7. Supporting Information
+
+***
+## [210421] Google Meet
+
+### 요구사항 명세서 중간점검
+
+* 용어 통일
+> - "KIN COFFEE" -> "KINGO COFFEE"
+> - "cafe status" -> "ordering status"
+* actor 정리
+> - User: Skku 학생이 아닌 외부인 포함 가능
+> - Map API: Google Map API 사용
+> - 결제 API: Kakao Pay API 사용하지만 추후에 통합결제 확장 필요성 제기
+* 기능 정리
+> - Register & Login & Logout: Skku 통합 아이디 로그인이 아닌 회원가입 과정부터 필요, 자동 로그인 기능 추가
+> - Map View: 지도에서도 카페별 대기시간 표시 가능하도록
+> - Recommendation: 추천 기능의 효용성 의문 ex) A카페: 이동 5분 + 대기 5분, B카페: 이동 3분 + 대기 7분 => ?
+> - Waiting Status
+> - Ordering: reliability 때문에 무조건 선불 계산 필요
+> - Ordering Status: 주문 취소 기능 추가
+> - Point: 통합 포인트가 아닌 카페별 포인트로 변경
+> - Profile: 프로필에서 로그아웃 기능 추가
+* 기타 의문
+> - query를 data type으로 봐야 할까?
