@@ -107,3 +107,18 @@ IEEE Std 830-1998 p.11-20 참고
 > - Profile: 프로필에서 로그아웃 기능 추가
 * 기타 의문
 > - query를 data type으로 봐야 할까?
+
+***
+## [210505] Google Meet
+  
+### 디자인 명세서 역할 분담
+
+https://github.com/skkuse/2020spring_41class_team1/blob/master/docs/SDD_TEAM1.pdf 참고
+
+1. Preface, Introduction, System Architecture - Overall : 배수영
+2. System Architecture - Frontend : 김찬호
+3. System Architecture - Backend : 소예림
+4. Protocol Design : 유지수
+5. Database Design : 이준성
+6. Testing Plan, Development Plan : 박강인
+7. Supporting Information
