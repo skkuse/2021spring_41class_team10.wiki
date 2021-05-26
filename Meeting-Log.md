@@ -122,3 +122,41 @@ https://github.com/skkuse/2020spring_41class_team1/blob/master/docs/SDD_TEAM1.pd
 5. Database Design : 이준성
 6. Testing Plan, Development Plan : 박강인
 7. Supporting Information
+
+***
+## [210512] Google Meet
+
+### 디자인 명세서 중간점검
+
+* 프론트엔드 및 백엔드 기능 정리
+> - profile 및 payment 인터페이스 생성
+> - cart 인터페이스는 프론트엔드가 아닌 백엔드에서 처리
+* 데이터베이스 정리
+> - Order entity에 order time 및 status key 추가 -> 대기 시간 계산
+* 기타 의문
+> - user id 가 의미하는 것? -> 자동생성되는 고유번호로 정리, 로그인은 email로 하는 것으로!
+
+***
+## [210521] 카카오톡
+  
+### 테스트 계획 명세서 역할 분담
+
+https://canvas.skku.edu/courses/19186/files/2942345/download 참고
+
+1. Introduction & Supporting Information : 박강인
+2. Approach : 유지수
+3. Software Unit Test - 1 : 이준성
+4. Software Unit Test - 2 : 소예림
+5. Software Unit Test - 3 : 배수영
+6. Software Interface Test : 김찬호
+
+***
+## [210526] Google Meet
+
+### 테스트 계획 명세서 중간점검
+
+* Software Unit Test 정리
+> - 테스트 케이스 및 pseudo code 생략
+> - 각 unit test 별로 success 와 failure test 만들기
+* Software Interface Test 정리
+> - API test tool은 spring boot 자체 지원 test 사용
